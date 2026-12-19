@@ -1,0 +1,160 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PHISHGUARD | AI Cybersecurity</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🛡 PHISH<span>GUARD</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#scanner">Scanner</a>
+        <a href="#features">Features</a>
+        <a href="#history">History</a>
+    </nav>
+
+    <div class="status">● SYSTEM ACTIVE</div>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <p class="tag">ARTIFICIAL INTELLIGENCE × CYBERSECURITY</p>
+
+    <h1>
+        Don't Trust Every Link.<br>
+        <span>Verify Before You Click.</span>
+    </h1>
+
+    <p class="subtitle">
+        Protect yourself from malicious websites using
+        intelligent machine learning-based URL detection.
+    </p>
+
+
+    <!-- URL SCANNER -->
+
+    <div class="scanner-box" id="scanner">
+
+        <h2>🔍 URL Threat Scanner</h2>
+
+        <p>Enter a website URL to analyse its security.</p>
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="https://example.com"
+                aria-label="Website URL"
+            >
+
+            <button
+                type="button"
+                id="scanButton"
+                onclick="scanURL()"
+            >
+                Scan URL →
+            </button>
+
+        </div>
+
+        <div id="loading" class="loading hidden">
+
+            <div class="loader"></div>
+
+            Analysing URL security...
+
+        </div>
+
+        <div
+            id="result"
+            class="result hidden"
+            aria-live="polite">
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES SECTION -->
+
+<section class="features" id="features">
+
+    <h2>Intelligent Protection</h2>
+
+    <div class="feature-grid">
+
+        <div class="card">
+            <h3>🧠 AI Detection</h3>
+            <p>
+                Machine learning-based phishing URL classification.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Quick Analysis</h3>
+            <p>
+                Analyse URL characteristics and identify suspicious patterns.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🛡 Threat Awareness</h3>
+            <p>
+                Understand potential URL-based security threats.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SCAN HISTORY -->
+
+<section class="history" id="history">
+
+    <h2>Recent Scan History</h2>
+
+    <div id="historyList">
+        <p>No URLs scanned yet.</p>
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 PHISHGUARD | AI-Powered Phishing Detection System
+    </p>
+
+    <p>Stay Alert. Stay Protected.</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT CONNECTION -->
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
+```
